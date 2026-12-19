@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-en="Community Reviews | Bhiman Health Connect"
+           data-ne="सामुदायिक समीक्षा | भिमान हेल्थ कनेक्ट">
+        Community Reviews | Bhiman Health Connect
+    </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo"><span>✚</span> Bhiman Health Connect</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html" data-en="Home" data-ne="गृहपृष्ठ">Home</a></li>
+            <li><a href="facilities.html" data-en="Facilities" data-ne="स्वास्थ्य सुविधा">Facilities</a></li>
+            <li><a href="health-education.html" data-en="Education" data-ne="स्वास्थ्य शिक्षा">Education</a></li>
+            <li><a href="emergency.html" data-en="Emergency" data-ne="आपतकालीन सेवा">Emergency</a></li>
+            <li><a href="appointment.html" data-en="Appointment" data-ne="समय लिनुहोस्">Appointment</a></li>
+            <li><a href="community-support.html" data-en="Community" data-ne="समुदाय">Community</a></li>
+            <li><a href="contact.html" data-en="Contact" data-ne="सम्पर्क">Contact</a></li>
+        </ul>
+
+        <button id="languageBtn">नेपाली</button>
+    </nav>
+</header>
+
+<!-- Reviews Banner -->
+<section class="reviews-banner">
+    <h1 data-en="Community Reviews & Feedback"
+        data-ne="सामुदायिक समीक्षा तथा प्रतिक्रिया">
+        Community Reviews & Feedback
+    </h1>
+
+    <p data-en="Your feedback helps us improve healthcare awareness."
+       data-ne="तपाईंको प्रतिक्रियाले स्वास्थ्य सचेतना सुधार गर्न सहयोग गर्छ।">
+        Your feedback helps us improve healthcare awareness.
+    </p>
+</section>
+
+<!-- Introduction -->
+<section class="reviews-intro">
+    <h2 data-en="Share Your Experience"
+        data-ne="आफ्नो अनुभव साझा गर्नुहोस्">
+        Share Your Experience
+    </h2>
+
+    <p data-en="We welcome suggestions, opinions, and feedback from the Bhiman community to improve this healthcare awareness platform. Your voice helps us build a healthier community."
+       data-ne="यस स्वास्थ्य सचेतना प्लेटफर्मलाई सुधार गर्न हामी भिमान समुदायका सुझाव, विचार र प्रतिक्रियाहरूलाई स्वागत गर्दछौँ। तपाईंको आवाजले स्वस्थ समुदाय निर्माण गर्न सहयोग गर्छ।">
+        We welcome suggestions, opinions, and feedback from the
+        Bhiman community to improve this healthcare awareness platform.
+        Your voice helps us build a healthier community.
+    </p>
+</section>
+
+<!-- Review Form -->
+<section class="review-section">
+
+    <div class="review-container">
+
+        <h2 data-en="Write a Review"
+            data-ne="समीक्षा लेख्नुहोस्">
+            Write a Review
+        </h2>
+
+        <form id="reviewForm">
+
+            <div class="form-group">
+                <label for="reviewName"
+                       data-en="Your Name *"
+                       data-ne="तपाईंको नाम *">
+                    Your Name *
+                </label>
+
+                <input
+                    type="text"
+                    id="reviewName"
+                    placeholder="Enter your name"
+                    data-en-placeholder="Enter your name"
+                    data-ne-placeholder="आफ्नो नाम लेख्नुहोस्"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="rating"
+                       data-en="Your Rating *"
+                       data-ne="तपाईंको मूल्याङ्कन *">
+                    Your Rating *
+                </label>
+
+                <select id="rating" required>
+                    <option value=""
+                            data-en="Select rating"
+                            data-ne="मूल्याङ्कन छान्नुहोस्">
+                        Select rating
+                    </option>
+
+                    <option value="5"
+                            data-en="★★★★★ - Excellent"
+                            data-ne="★★★★★ - उत्कृष्ट">
+                        ★★★★★ - Excellent
+                    </option>
+
+                    <option value="4"
+                            data-en="★★★★ - Very Good"
+                            data-ne="★★★★ - धेरै राम्रो">
+                        ★★★★ - Very Good
+                    </option>
+
+                    <option value="3"
+                            data-en="★★★ - Good"
+                            data-ne="★★★ - राम्रो">
+                        ★★★ - Good
+                    </option>
+
+                    <option value="2"
+                            data-en="★★ - Fair"
+                            data-ne="★★ - सामान्य">
+                        ★★ - Fair
+                    </option>
+
+                    <option value="1"
+                            data-en="★ - Poor"
+                            data-ne="★ - कमजोर">
+                        ★ - Poor
+                    </option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="feedbackType"
+                       data-en="Feedback Type *"
+                       data-ne="प्रतिक्रियाको प्रकार *">
+                    Feedback Type *
+                </label>
+
+                <select id="feedbackType" required>
+                    <option value=""
+                            data-en="Select feedback type"
+                            data-ne="प्रतिक्रियाको प्रकार छान्नुहोस्">
+                        Select feedback type
+                    </option>
+
+                    <option value="Suggestion"
+                            data-en="Suggestion"
+                            data-ne="सुझाव">
+                        Suggestion
+                    </option>
+
+                    <option value="Complaint"
+                            data-en="Complaint"
+                            data-ne="गुनासो">
+                        Complaint
+                    </option>
+
+                    <option value="Compliment"
+                            data-en="Compliment"
+                            data-ne="प्रशंसा">
+                        Compliment
+                    </option>
+
+                    <option value="Question"
+                            data-en="Question"
+                            data-ne="प्रश्न">
+                        Question
+                    </option>
+
+                    <option value="General Review"
+                            data-en="General Review"
+                            data-ne="सामान्य समीक्षा">
+                        General Review
+                    </option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="reviewMessage"
+                       data-en="Your Feedback *"
+                       data-ne="तपाईंको प्रतिक्रिया *">
+                    Your Feedback *
+                </label>
+
+                <textarea
+                    id="reviewMessage"
+                    rows="5"
+                    placeholder="Write your feedback here"
+                    data-en-placeholder="Write your feedback here"
+                    data-ne-placeholder="आफ्नो प्रतिक्रिया यहाँ लेख्नुहोस्"
+                    required
+                ></textarea>
+            </div>
+
+            <button type="submit" class="btn primary-btn"
+                    data-en="Submit Review"
+                    data-ne="समीक्षा पेश गर्नुहोस्">
+                Submit Review
+            </button>
+
+            <p id="reviewStatus"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- Submitted Reviews -->
+<section class="display-reviews">
+
+    <h2 data-en="Submitted Community Reviews"
+        data-ne="पेश गरिएका सामुदायिक समीक्षाहरू">
+        Submitted Community Reviews
+    </h2>
+
+    <p data-en="Read community opinions, ratings, and suggestions about Bhiman Health Connect."
+       data-ne="भिमान हेल्थ कनेक्टबारे समुदायका विचार, मूल्याङ्कन र सुझावहरू पढ्नुहोस्।">
+        Read community opinions, ratings, and suggestions
+        about Bhiman Health Connect.
+    </p>
+
+    <div id="reviewsList">
+        <p data-en="No reviews have been submitted yet."
+           data-ne="अहिलेसम्म कुनै समीक्षा पेश गरिएको छैन।">
+            No reviews have been submitted yet.
+        </p>
+    </div>
+
+</section>
+
+<!-- Community Feedback Link -->
+<section class="reviews-intro">
+
+    <h2 data-en="Want to Participate in Community Activities?"
+        data-ne="सामुदायिक गतिविधिहरूमा सहभागी हुन चाहनुहुन्छ?">
+        Want to Participate in Community Activities?
+    </h2>
+
+    <p data-en="Visit our Community Support page to learn about health awareness programs, community activities, and ways to get involved."
+       data-ne="स्वास्थ्य सचेतना कार्यक्रम, सामुदायिक गतिविधि र सहभागी हुने तरिकाबारे जान्न हाम्रो सामुदायिक सहयोग पृष्ठ हेर्नुहोस्।">
+        Visit our Community Support page to learn about
+        health awareness programs, community activities,
+        and ways to get involved.
+    </p>
+
+    <a href="community-support.html" class="btn primary-btn"
+       data-en="Visit Community Support"
+       data-ne="सामुदायिक सहयोग पृष्ठ हेर्नुहोस्">
+        Visit Community Support
+    </a>
+
+</section>
+
+<!-- Footer -->
+<footer>
+    <h3>Bhiman Health Connect</h3>
+
+    <p data-en="Healthcare awareness for stronger communities."
+       data-ne="सुदृढ समुदायका लागि स्वास्थ्य सचेतना।">
+        Healthcare awareness for stronger communities.
+    </p>
+
+    <p data-en="Aligned with Sustainable Development Goal 3."
+       data-ne="दिगो विकास लक्ष्य ३ सँग सम्बन्धित।">
+        Aligned with Sustainable Development Goal 3.
+    </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

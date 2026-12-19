@@ -1,0 +1,952 @@
+
+/* =================================
+   BHIMAN HEALTH CONNECT
+   MAIN STYLESHEET
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f9fc;
+    color: #263238;
+    line-height: 1.6;
+}
+
+/* =================================
+   NAVIGATION
+================================= */
+
+header {
+    background: #ffffff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    color: #087f8c;
+}
+
+.logo span {
+    color: #10a6a0;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #263238;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #087f8c;
+}
+
+#languageBtn {
+    background: #087f8c;
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* =================================
+   HOMEPAGE HERO
+================================= */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background: linear-gradient(120deg, #e0f7f5, #eaf4ff);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.tagline {
+    color: #087f8c;
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #183b46;
+}
+
+.hero h1 span {
+    display: block;
+    color: #079b91;
+}
+
+.hero-content > p:not(.tagline) {
+    font-size: 17px;
+    max-width: 650px;
+    margin-bottom: 28px;
+    color: #52636a;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #087f8c;
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #05616b;
+}
+
+.secondary-btn {
+    border: 2px solid #087f8c;
+    color: #087f8c;
+}
+
+.secondary-btn:hover {
+    background: #087f8c;
+    color: white;
+}
+
+/* =================================
+   ABOUT
+================================= */
+
+.about {
+    padding: 75px 10%;
+    text-align: center;
+    background: white;
+}
+
+.about h2,
+.services h2,
+.awareness h2,
+.contact h2 {
+    font-size: 32px;
+    color: #183b46;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    color: #64747a;
+    font-size: 17px;
+}
+
+/* =================================
+   SERVICES
+================================= */
+
+.services {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.section-description {
+    color: #64747a;
+    margin-bottom: 35px;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.service-card {
+    background: white;
+    padding: 30px 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+    text-align: left;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1);
+}
+
+.service-card h3 {
+    color: #087f8c;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #64747a;
+    margin-bottom: 18px;
+}
+
+.service-card a {
+    color: #087f8c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* =================================
+   AWARENESS AND CONTACT
+================================= */
+
+.awareness {
+    padding: 75px 20px;
+    text-align: center;
+    background: #e0f7f5;
+}
+
+.awareness p {
+    margin-bottom: 25px;
+    color: #52636a;
+}
+
+.contact {
+    padding: 75px 20px;
+    text-align: center;
+    background: white;
+}
+
+.contact p {
+    margin-bottom: 25px;
+    color: #64747a;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background: #183b46;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer h3 {
+    margin-bottom: 12px;
+}
+
+footer p {
+    margin: 7px 0;
+    color: #d4e5e8;
+}
+
+.copyright {
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+/* =================================
+   COMMON INNER PAGE BANNERS
+================================= */
+
+.facilities-banner,
+.emergency-banner,
+.appointment-banner,
+.community-banner,
+.reviews-banner,
+.contact-banner {
+    background: linear-gradient(135deg, #087f8c, #064e70);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.facilities-banner h1,
+.emergency-banner h1,
+.appointment-banner h1,
+.community-banner h1,
+.reviews-banner h1,
+.contact-banner h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+/* =================================
+   COMMON INNER PAGE SECTIONS
+================================= */
+
+.health-post-info,
+.health-services,
+.preventive-section,
+.medicine-section,
+.education-intro,
+.education-topics,
+.education-message,
+.emergency-intro,
+.emergency-services,
+.emergency-message,
+.appointment-section,
+.community-intro,
+.community-activities,
+.community-message,
+.review-section,
+.reviews-intro,
+.contact-details,
+.contact-form-section {
+    padding: 55px 8%;
+}
+
+.section-heading,
+.education-intro,
+.emergency-intro,
+.community-intro,
+.reviews-intro {
+    text-align: center;
+}
+
+.section-heading h2,
+.health-post-info h2,
+.education-topics h2,
+.emergency-services h2,
+.contact-details h2 {
+    color: #087f8c;
+    margin-bottom: 20px;
+}
+
+/* =================================
+   COMMON GRIDS AND CARDS
+================================= */
+
+.info-grid,
+.service-grid,
+.preventive-grid,
+.emergency-grid,
+.community-grid,
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.info-card,
+.service-item,
+.preventive-card,
+.emergency-card,
+.community-card,
+.contact-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.08);
+}
+
+.info-card h3,
+.service-item h3,
+.preventive-card h3,
+.emergency-card h3,
+.community-card h3,
+.contact-card h3 {
+    color: #087f8c;
+    margin-bottom: 12px;
+}
+
+.info-card p,
+.service-item p,
+.preventive-card p,
+.emergency-card p,
+.community-card p,
+.contact-card p {
+    line-height: 1.7;
+}
+
+/* =================================
+   MEDICINE SECTION
+================================= */
+
+.medicine-section {
+    background: #eef8f8;
+}
+
+.medicine-content {
+    max-width: 900px;
+    margin: auto;
+}
+
+.medicine-points {
+    line-height: 2;
+    padding-left: 25px;
+}
+
+.education-message,
+.emergency-message,
+.community-message {
+    background: #eef8f8;
+    text-align: center;
+}
+
+/* =================================
+   FORMS
+================================= */
+
+.appointment-container,
+.contact-form-container,
+.review-container {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #087f8c;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.primary-btn {
+    background: #087f8c;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.primary-btn:hover {
+    background: #065f68;
+}
+
+/* =================================
+   REVIEWS
+================================= */
+
+#reviewsList {
+    margin-top: 25px;
+}
+
+.review-card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+#contactStatus,
+#appointmentMessage,
+#reviewStatus {
+    margin-top: 15px;
+}
+
+/* =================================
+   CONTACT CARDS
+================================= */
+
+.contact-card {
+    text-align: center;
+}
+
+.contact-card span {
+    font-size: 30px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.contact-card a {
+    color: #087f8c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* =================================
+   FACILITIES LOCATION AND HOURS
+================================= */
+
+.facility-location {
+    padding: 60px 8%;
+    background: #f4f9fa;
+    text-align: center;
+}
+
+.facility-location > h2 {
+    color: #087f8c;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.location-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.location-box {
+    background: white;
+    border: 1px solid #d5e5e8;
+    border-radius: 14px;
+    padding: 35px 25px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.location-box:hover {
+    transform: translateY(-5px);
+}
+
+.location-box h3,
+.location-box h2 {
+    color: #087f8c;
+    margin-bottom: 15px;
+}
+
+.location-box p {
+    color: #555;
+    line-height: 1.8;
+}
+
+.location-box a {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 11px 18px;
+    background: #087f8c;
+    color: white;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+.location-box a:hover {
+    background: #065f68;
+}
+
+/* =================================
+   HEALTH EDUCATION HERO
+================================= */
+
+.education-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 40px 8%;
+    background: linear-gradient(135deg, #087f8c, #064e70);
+    color: white;
+    text-align: left;
+}
+
+.education-banner-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.education-banner-content h1 {
+    font-size: 36px;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.education-banner-content p {
+    font-size: 17px;
+}
+
+.education-banner-image {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.education-banner-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* =================================
+   EDUCATION INTRODUCTION
+================================= */
+
+.education-intro {
+    max-width: 1100px;
+    margin: auto;
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.education-intro h2 {
+    color: #087f8c;
+    margin-bottom: 18px;
+}
+
+.education-intro p {
+    max-width: 900px;
+    margin: auto;
+    line-height: 1.8;
+    color: #52636a;
+}
+
+/* =================================
+   EDUCATION TOPICS
+================================= */
+
+.education-topics {
+    padding: 55px 5%;
+}
+
+.education-topics .section-heading {
+    text-align: center;
+}
+
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.education-card {
+    background: white;
+    padding: 0;
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+}
+
+.education-card img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.education-card-content {
+    padding: 22px;
+    line-height: 1.7;
+}
+
+.education-card-content h3 {
+    color: #087f8c;
+    margin-bottom: 12px;
+}
+
+.education-card-content p {
+    color: #52636a;
+}
+
+.education-card-content h4 {
+    color: #16834a;
+    margin-top: 18px;
+    margin-bottom: 10px;
+}
+
+.education-card-content ul {
+    padding-left: 22px;
+    margin-top: 10px;
+}
+
+.education-card-content li {
+    margin-bottom: 9px;
+    line-height: 1.6;
+}
+
+/* Seventh card centered */
+.education-card-last {
+    grid-column: 1 / -1;
+    width: 50%;
+    justify-self: center;
+}
+
+/* =================================
+   ACCESS HEALTH EDUCATION
+================================= */
+
+.education-access {
+    padding: 55px 5%;
+    background: #eef8f8;
+}
+
+.access-container {
+    max-width: 1100px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.access-card {
+    background: white;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.access-card img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.access-content {
+    padding: 22px;
+}
+
+.access-content h3 {
+    color: #087f8c;
+    margin-bottom: 12px;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    /* Health Education Banner */
+    .education-banner {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 35px 6%;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .education-banner-content {
+        width: 100%;
+    }
+
+    .education-banner-content h1 {
+        font-size: 29px;
+    }
+
+    .education-banner-image {
+        flex: none;
+        width: 100%;
+    }
+
+    .education-banner-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Education Topics */
+    .education-grid,
+    .access-container {
+        grid-template-columns: 1fr;
+    }
+
+    .education-card-last {
+        grid-column: auto;
+        width: 100%;
+    }
+
+    /* Facilities */
+    .location-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Inner Page Headings */
+    .facilities-banner h1,
+    .emergency-banner h1,
+    .appointment-banner h1,
+    .community-banner h1,
+    .reviews-banner h1,
+    .contact-banner h1 {
+        font-size: 28px;
+    }
+
+    /* Inner Page Sections */
+    .health-post-info,
+    .health-services,
+    .preventive-section,
+    .medicine-section,
+    .education-intro,
+    .education-topics,
+    .education-message,
+    .emergency-intro,
+    .emergency-services,
+    .emergency-message,
+    .appointment-section,
+    .community-intro,
+    .community-activities,
+    .community-message,
+    .review-section,
+    .reviews-intro,
+    .contact-details,
+    .contact-form-section {
+        padding: 35px 5%;
+    }
+
+    /* Forms */
+    .appointment-container,
+    .contact-form-container,
+    .review-container {
+        padding: 20px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 65px 7%;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about h2,
+    .services h2,
+    .awareness h2,
+    .contact h2 {
+        font-size: 27px;
+    }
+
+}
+
+/* MOBILE HEADER ALIGNMENT FIX */
+
+@media screen and (max-width: 768px) {
+
+    header .navbar {
+        display: grid !important;
+        grid-template-columns: 1fr auto;
+        grid-template-rows: auto auto;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 15px;
+    }
+
+    header .navbar .logo {
+        grid-column: 1;
+        grid-row: 1;
+        min-width: 0;
+    }
+
+    header .navbar #languageBtn {
+        grid-column: 2;
+        grid-row: 1;
+        justify-self: end;
+        align-self: center;
+        margin: 0 !important;
+        position: static !important;
+    }
+
+    header .navbar .nav-links {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        width: 100%;
+        margin: 0;
+        justify-content: center;
+    }
+
+}

@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-en="Appointment | Bhiman Health Connect"
+           data-ne="अपोइन्टमेन्ट | भिमान हेल्थ कनेक्ट">
+        Appointment | Bhiman Health Connect
+    </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo"><span>✚</span> Bhiman Health Connect</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html" data-en="Home" data-ne="गृहपृष्ठ">Home</a></li>
+            <li><a href="facilities.html" data-en="Facilities" data-ne="स्वास्थ्य सुविधा">Facilities</a></li>
+            <li><a href="health-education.html" data-en="Education" data-ne="स्वास्थ्य शिक्षा">Education</a></li>
+            <li><a href="emergency.html" data-en="Emergency" data-ne="आपतकालीन सेवा">Emergency</a></li>
+            <li><a href="appointment.html" data-en="Appointment" data-ne="समय लिनुहोस्">Appointment</a></li>
+            <li><a href="contact.html" data-en="Contact" data-ne="सम्पर्क">Contact</a></li>
+        </ul>
+
+        <button id="languageBtn">नेपाली</button>
+    </nav>
+</header>
+
+<!-- Appointment Heading -->
+<section class="appointment-banner">
+    <h1 data-en="Book a Health Appointment"
+        data-ne="स्वास्थ्य सेवाका लागि समय लिनुहोस्">
+        Book a Health Appointment
+    </h1>
+
+    <p data-en="Fill in the form below to request a healthcare appointment."
+       data-ne="स्वास्थ्य सेवाका लागि समय अनुरोध गर्न तलको फारम भर्नुहोस्।">
+        Fill in the form below to request a healthcare appointment.
+    </p>
+</section>
+
+<!-- Appointment Form -->
+<section class="appointment-section">
+
+    <div class="appointment-container">
+
+        <h2 data-en="Appointment Request Form"
+            data-ne="अपोइन्टमेन्ट अनुरोध फारम">
+            Appointment Request Form
+        </h2>
+
+        <form id="appointmentForm">
+
+            <div class="form-group">
+                <label for="fullname"
+                       data-en="Full Name *"
+                       data-ne="पूरा नाम *">
+                    Full Name *
+                </label>
+
+                <input type="text" id="fullname" name="fullname"
+                       placeholder="Enter your full name"
+                       data-en-placeholder="Enter your full name"
+                       data-ne-placeholder="आफ्नो पूरा नाम लेख्नुहोस्"
+                       required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone"
+                       data-en="Phone Number *"
+                       data-ne="फोन नम्बर *">
+                    Phone Number *
+                </label>
+
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter your phone number"
+                       data-en-placeholder="Enter your phone number"
+                       data-ne-placeholder="आफ्नो फोन नम्बर लेख्नुहोस्"
+                       required>
+            </div>
+
+            <div class="form-group">
+                <label for="email"
+                       data-en="Email Address"
+                       data-ne="इमेल ठेगाना">
+                    Email Address
+                </label>
+
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email address"
+                       data-en-placeholder="Enter your email address"
+                       data-ne-placeholder="आफ्नो इमेल ठेगाना लेख्नुहोस्">
+            </div>
+
+            <!-- Health Services -->
+            <div class="form-group">
+                <label for="service"
+                       data-en="Select Health Service *"
+                       data-ne="स्वास्थ्य सेवा छान्नुहोस् *">
+                    Select Health Service *
+                </label>
+
+                <select id="service" name="service" required>
+
+                    <option value=""
+                            data-en="Choose a service"
+                            data-ne="सेवा छान्नुहोस्">
+                        Choose a service
+                    </option>
+
+                    <option value="General Health Checkup"
+                            data-en="General Health Check-up"
+                            data-ne="सामान्य स्वास्थ्य जाँच">
+                        General Health Check-up
+                    </option>
+
+                    <option value="Maternal Health Care"
+                            data-en="Maternal Health Care"
+                            data-ne="मातृ स्वास्थ्य सेवा">
+                        Maternal Health Care
+                    </option>
+
+                    <option value="Child Health Care"
+                            data-en="Child Health Care"
+                            data-ne="बाल स्वास्थ्य सेवा">
+                        Child Health Care
+                    </option>
+
+                    <option value="Vaccination and Immunization"
+                            data-en="Vaccination and Immunization"
+                            data-ne="खोप सेवा">
+                        Vaccination and Immunization
+                    </option>
+
+                    <option value="Family Planning"
+                            data-en="Family Planning"
+                            data-ne="परिवार नियोजन">
+                        Family Planning
+                    </option>
+
+                    <option value="Nutrition Counseling"
+                            data-en="Nutrition Counseling"
+                            data-ne="पोषण परामर्श">
+                        Nutrition Counseling
+                    </option>
+
+                    <option value="Blood Pressure Check"
+                            data-en="Blood Pressure Check"
+                            data-ne="रक्तचाप जाँच">
+                        Blood Pressure Check
+                    </option>
+
+                    <option value="Diabetes Screening"
+                            data-en="Diabetes Screening"
+                            data-ne="मधुमेह परीक्षण">
+                        Diabetes Screening
+                    </option>
+
+                    <option value="Minor Injury Consultation"
+                            data-en="Minor Injury Consultation"
+                            data-ne="सामान्य चोटपटकसम्बन्धी परामर्श">
+                        Minor Injury Consultation
+                    </option>
+
+                    <option value="Elderly Health Care"
+                            data-en="Elderly Health Care"
+                            data-ne="ज्येष्ठ नागरिक स्वास्थ्य सेवा">
+                        Elderly Health Care
+                    </option>
+
+                    <option value="Mental Health Counseling"
+                            data-en="Mental Health Counseling"
+                            data-ne="मानसिक स्वास्थ्य परामर्श">
+                        Mental Health Counseling
+                    </option>
+
+                    <option value="Dental Health Consultation"
+                            data-en="Dental Health Consultation"
+                            data-ne="दन्त स्वास्थ्य परामर्श">
+                        Dental Health Consultation
+                    </option>
+
+                    <option value="Eye Health Checkup"
+                            data-en="Eye Health Check-up"
+                            data-ne="आँखा स्वास्थ्य जाँच">
+                        Eye Health Check-up
+                    </option>
+
+                    <option value="Health Education"
+                            data-en="Health Education and Awareness"
+                            data-ne="स्वास्थ्य शिक्षा तथा सचेतना">
+                        Health Education and Awareness
+                    </option>
+
+                    <option value="Other"
+                            data-en="Other Health Services"
+                            data-ne="अन्य स्वास्थ्य सेवाहरू">
+                        Other Health Services
+                    </option>
+
+                </select>
+            </div>
+
+            <!-- Appointment Date -->
+            <div class="form-group">
+                <label for="date"
+                       data-en="Preferred Appointment Date *"
+                       data-ne="अपोइन्टमेन्टको इच्छित मिति *">
+                    Preferred Appointment Date *
+                </label>
+
+                <input type="date" id="date" name="date" required>
+            </div>
+
+            <!-- Additional Information -->
+            <div class="form-group">
+                <label for="message"
+                       data-en="Additional Information"
+                       data-ne="थप जानकारी">
+                    Additional Information
+                </label>
+
+                <textarea id="message" name="message"
+                          rows="5"
+                          placeholder="Write your message here"
+                          data-en-placeholder="Write your message here"
+                          data-ne-placeholder="आफ्नो सन्देश यहाँ लेख्नुहोस्"></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="btn primary-btn"
+                    data-en="Submit Appointment Request"
+                    data-ne="अपोइन्टमेन्ट अनुरोध पेश गर्नुहोस्">
+                Submit Appointment Request
+            </button>
+
+            <p id="appointmentMessage"></p>
+
+        </form>
+
+        <p data-en="Note: This is a demonstration form. Online appointment booking and confirmation are not connected yet."
+           data-ne="नोट: यो प्रदर्शनका लागि बनाइएको फारम हो। अनलाइन अपोइन्टमेन्ट बुकिङ र पुष्टि गर्ने सेवा अझै जोडिएको छैन।">
+            Note: This is a demonstration form. Online appointment booking and confirmation are not connected yet.
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+    <h3>Bhiman Health Connect</h3>
+
+    <p data-en="Healthcare awareness for stronger communities."
+       data-ne="सुदृढ समुदायका लागि स्वास्थ्य सचेतना।">
+        Healthcare awareness for stronger communities.
+    </p>
+
+    <p data-en="Aligned with Sustainable Development Goal 3."
+       data-ne="दिगो विकास लक्ष्य ३ सँग सम्बन्धित।">
+        Aligned with Sustainable Development Goal 3.
+    </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
