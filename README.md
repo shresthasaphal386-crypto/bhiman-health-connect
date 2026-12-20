@@ -30,7 +30,7 @@ A community-focused healthcare awareness website developed for Bhiman, Ward No. 
 [Visit Bhiman Health Connect](https://shresthasaphal386-crypto.github.io/bhiman-health-connect/)
 
 ### Project Report
-[View or Download Project Report (PDF)]("C:\Users\lenovo\OneDrive\Pictures\Screenshots\Bhiman_Health_Connect_Report.pdf..pdf")
+[View or Download Project Report (PDF)](https://github.com/shresthasaphal386-crypto/bhiman-health-connect/blob/main/Bhiman_Health_Connect_Report.pdf..pdf)
 
 ### Purpose
 ## Community Healthcare Survey
