@@ -42,4 +42,9 @@ A questionnaire was prepared to understand healthcare awareness and accessibilit
 https://forms.gle/2cFczkCZcAFG734ZA
 
 Survey responses are collected through Google Forms and organized in Google Sheets for analysis.
+## Community Survey and Data Collection
+
+**Questionnaire:** https://forms.gle/2cFczkCZcAFG734ZA
+
+**Response Management:** Responses are collected through Google Forms and automatically organized in a linked Google Sheets spreadsheet. The raw response spreadsheet is maintained privately to protect respondent information.
 This project demonstrates how web technology can organize and improve access to healthcare awareness and community information. The website is for educational and informational purposes only.
