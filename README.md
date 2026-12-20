@@ -44,7 +44,8 @@ https://forms.gle/2cFczkCZcAFG734ZA
 Survey responses are collected through Google Forms and organized in Google Sheets for analysis.
 ## Community Survey and Data Collection
 
-**Data Collection:** https://docs.google.com/spreadsheets/d/1tItS03MA1VemPh7609bXEyhCeiIQvUkU3kcmhfn7PJg/edit?resourcekey=&gid=1777451574#gid=1777451574
+**Data Collection:** https://docs.google.com/spreadsheets/d/1tBkT24lGh27GssAk-LrUgBzUS9dhInkLOgcjBwgSdn8/edit?resourcekey=&gid=1236438549#gid=1236438549
+**public summary:** https://docs.google.com/spreadsheets/d/1tBkT24lGh27GssAk-LrUgBzUS9dhInkLOgcjBwgSdn8/edit?resourcekey=&gid=553114056#gid=553114056
 
 **Response Management:** Responses are collected through Google Forms and automatically organized in a linked Google Sheets spreadsheet. The raw response spreadsheet is maintained privately to protect respondent information.
 This project demonstrates how web technology can organize and improve access to healthcare awareness and community information. The website is for educational and informational purposes only.
