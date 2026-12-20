@@ -33,4 +33,13 @@ A community-focused healthcare awareness website developed for Bhiman, Ward No. 
 [View or Download Project Report (PDF)](Bhiman_Health_Connect_Report.pdf)
 
 ### Purpose
+## Community Healthcare Survey
+
+A questionnaire was prepared to understand healthcare awareness and accessibility in Bhiman, Sindhuli.
+
+**Participate in the Survey:**
+
+https://forms.gle/2cFczkCZcAFG734ZA
+
+Survey responses are collected through Google Forms and organized in Google Sheets for analysis.
 This project demonstrates how web technology can organize and improve access to healthcare awareness and community information. The website is for educational and informational purposes only.
